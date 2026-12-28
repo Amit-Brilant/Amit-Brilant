@@ -6,19 +6,22 @@ Data scientist working on **computer vision and deep learning for medical imagin
 and LLM applications. M.Sc. in Electrical & Computer Engineering, Ben-Gurion University.
 
 - 🔬 M.Sc. thesis: a three-stage pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound, with Meir Medical Center
+- 📄 Co-first author of the [paper](https://doi.org/10.1371/journal.pdig.0001890) based on it, published in *PLOS Digital Health* (2026)
 - 🏥 Background in medical engineering, day-to-day work with clinical trial data
 - 🤖 Building LLM tools: RAG, agents and internal AI applications
 
 ## 🌐 Socials:
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F4E79?logo=googlechrome&logoColor=white)](https://amit-brilant.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amitbrilant/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=EOIhHI8AAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0347-1707)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amitbrilant@gmail.com)
 
 ## 📌 Featured projects
 
 | Project | What it does | Result |
 |---|---|---|
-| [**Ovarian carcinoma diagnosis from ultrasound**](https://github.com/Amit-Brilant/ovarian-cancer-tvus-pipeline) | M.Sc. thesis. EfficientNet-B7 triage, YOLOv8 lesion localisation, and a benign vs malignant classifier fusing CNN embeddings with Segment Anything shape features. Public code and dataset | 0.952 accuracy, 0.964 AUC (patient level) |
+| [**Ovarian carcinoma diagnosis from ultrasound**](https://github.com/Amit-Brilant/ovarian-cancer-tvus-pipeline) | M.Sc. thesis. EfficientNet-B7 triage, YOLOv8 lesion localisation, and a benign vs malignant classifier fusing CNN embeddings with Segment Anything shape features. [Paper](https://doi.org/10.1371/journal.pdig.0001890), public code and dataset | 0.952 accuracy, 0.964 AUC (patient level) |
 | [**Self-supervised cell segmentation**](https://github.com/Amit-Brilant/cell-segmentation-byol-unet) | BYOL pretraining of a U-Net encoder on unlabelled microscopy, then fine-tuning for 3-class segmentation | Up to +12.4% mean SEG over the supervised baseline |
 | [**Virtual biopsy for early melanoma detection**](https://github.com/Amit-Brilant/rcm-nevi-composite-pattern-classification) | B.Sc. final project with Sheba Medical Center. ConvNeXt on confocal microscopy tiles, with a clinical penalty matrix in both the loss and the metric | 90.7% clinically weighted accuracy |
 
